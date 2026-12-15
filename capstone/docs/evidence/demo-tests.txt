@@ -1,0 +1,14 @@
+Go 1.23.2 / Linux; 15 December 2026
+Command: go test -race -v ./... -count=1
+=== RUN   TestConcurrentOverlap
+--- PASS: TestConcurrentOverlap (0.00s)
+=== RUN   TestBookingBoundaries
+--- PASS: TestBookingBoundaries (0.00s)
+=== RUN   TestWorkflowAndOwnership
+--- PASS: TestWorkflowAndOwnership (0.01s)
+=== RUN   TestCancellationReleasesCapacity
+--- PASS: TestCancellationReleasesCapacity (0.01s)
+=== RUN   TestHTTPAuth
+--- PASS: TestHTTPAuth (0.01s)
+PASS
+ok  	carservice/demo	1.047s
